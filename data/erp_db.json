@@ -1,0 +1,102 @@
+{
+  "PO-98765": {
+    "ruc": "20123456789",
+    "amount": 20000.0,
+    "status": "APPROVED",
+    "items": [
+      {
+        "concept": "Asphalt Mix Supply",
+        "amount": 15000.0
+      },
+      {
+        "concept": "Road Maintenance",
+        "amount": 5000.0
+      }
+    ],
+    "email": "supplier@limaexpressa.pe"
+  },
+  "PO-11111": {
+    "ruc": "20111111111",
+    "amount": 100.0,
+    "status": "APPROVED",
+    "items": [
+      {
+        "concept": "Paper Clips",
+        "amount": 100.0
+      }
+    ],
+    "email": "office@supplies.com"
+  },
+  "PO-CANCELLED": {
+    "ruc": "20123456789",
+    "amount": 500.0,
+    "status": "CANCELLED",
+    "items": [
+      {
+        "concept": "Services",
+        "amount": 500.0
+      }
+    ],
+    "email": "supplier@limaexpressa.pe"
+  },
+  "PO-TAXERR": {
+    "ruc": "20222222222",
+    "amount": 1180.0,
+    "status": "APPROVED",
+    "items": [
+      {
+        "concept": "Subtotal",
+        "amount": 1000.0
+      },
+      {
+        "concept": "IGV",
+        "amount": 180.0
+      }
+    ],
+    "email": "tax@example.com"
+  },
+  "PO-MULTI": {
+    "ruc": "20333333333",
+    "amount": 3500.0,
+    "status": "APPROVED",
+    "items": [
+      {
+        "concept": "Item A",
+        "amount": 1000.0
+      },
+      {
+        "concept": "Item B",
+        "amount": 2500.0
+      }
+    ],
+    "email": "multi@example.com"
+  },
+  "PO-1001": {
+    "ruc": "20100012345",
+    "amount": 1500.0,
+    "status": "APPROVED",
+    "items": [
+      {
+        "concept": "Servicio de limpieza vial",
+        "amount": 1000.0
+      },
+      {
+        "concept": "Mantenimiento de \u00e1reas verdes",
+        "amount": 500.0
+      }
+    ],
+    "email": "supplier@limaexpressa.pe"
+  },
+  "PO-2002": {
+    "ruc": "20500067890",
+    "amount": 3000.0,
+    "status": "OPEN",
+    "items": [
+      {
+        "concept": "Repavimentaci\u00f3n de pista auxiliar",
+        "amount": 3000.0
+      }
+    ],
+    "email": "supplier@limaexpressa.pe"
+  }
+}

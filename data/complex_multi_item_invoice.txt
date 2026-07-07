@@ -1,0 +1,9 @@
+Provider RUC: 20333333333
+PO Reference: PO-MULTI
+Supplier Email: multi@example.com
+
+Items:
+- Item A: S/. 1000.00
+- Item B: S/. 2500.00
+
+Total Amount: S/. 3500.00

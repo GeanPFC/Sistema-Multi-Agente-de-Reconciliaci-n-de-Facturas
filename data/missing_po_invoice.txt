@@ -1,0 +1,7 @@
+Provider RUC: 20123456789
+Supplier Email: supplier@limaexpressa.pe
+
+Items:
+- Road Maintenance: S/. 20000.00
+
+Total Amount: S/. 20000.00

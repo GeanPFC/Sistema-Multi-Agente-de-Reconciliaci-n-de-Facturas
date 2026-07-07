@@ -1,0 +1,8 @@
+Provider RUC: 20123456789
+PO Reference: PO-98765
+Supplier Email: supplier@limaexpressa.pe
+
+Items:
+- Major Infrastructure: S/. 999999999.99
+
+Total Amount: S/. 999999999.99

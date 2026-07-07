@@ -1,0 +1,8 @@
+Provider RUC: 12345
+PO Reference: PO-98765
+Supplier Email: supplier@limaexpressa.pe
+
+Items:
+- Road Maintenance: S/. 20000.00
+
+Total Amount: S/. 20000.00

@@ -1,0 +1,9 @@
+Provider RUC: 20222222222
+PO Reference: PO-TAXERR
+Supplier Email: tax@example.com
+
+Items:
+- Subtotal: S/. 1000.00
+- IGV: S/. 150.00
+
+Total Amount: S/. 1150.00

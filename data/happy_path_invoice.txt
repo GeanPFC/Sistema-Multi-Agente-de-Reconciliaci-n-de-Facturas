@@ -1,0 +1,9 @@
+Provider RUC: 20123456789
+PO Reference: PO-98765
+Supplier Email: supplier@limaexpressa.pe
+
+Items:
+- Asphalt Mix Supply: S/. 15000.00
+- Road Maintenance: S/. 5000.00
+
+Total Amount: S/. 20000.00
